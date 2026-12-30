@@ -6,7 +6,7 @@ Creo utilidades, juegos y formas de personalizar dispositivos. Me interesan las 
 
 ---
 
-## `[01] Disponibles` · 4 proyectos publicados
+## `[01] Disponibles` · 5 repositorios públicos
 
 <table>
 <tr>
@@ -59,6 +59,19 @@ Dieciséis temas para iPod Mini 2G con Rockbox 4.0: Contrast y Mini Collection, 
 Mascota virtual para iPod Mini 2G con Rockbox 4.0. Crecimiento, cuidados, minijuegos y guardado local. Versión 1.1 de prueba.
 
 [Ver código](https://github.com/SlowBytes28/Byte-Pocket-Pet) · [Descargar](https://github.com/SlowBytes28/Byte-Pocket-Pet/releases/tag/v1.1)
+</td>
+</tr>
+<tr>
+<td width="92" align="center">
+<a href="https://github.com/SlowBytes28/Plus-Lab"><img src="https://raw.githubusercontent.com/SlowBytes28/Plus-Lab/main/chromium/icon128.png" alt="Plus Lab" width="72"></a>
+</td>
+<td>
+
+**[Plus Lab](https://github.com/SlowBytes28/Plus-Lab)**
+
+Edición independiente de YouTube+ para tiendas de navegadores. Identidad propia, versión 2.3.0 candidata; publicación en tiendas pendiente.
+
+[Ver proyecto](https://github.com/SlowBytes28/Plus-Lab) · [Descargas de prueba](https://github.com/SlowBytes28/Plus-Lab#descargas-y-estado)
 </td>
 </tr>
 </table>
